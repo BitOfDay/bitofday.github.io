@@ -1,29 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="BitOfDay">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#CFE8FF"/>
-      <stop offset="0.55" stop-color="#FFF4D6"/>
-      <stop offset="1" stop-color="#FFD8C2"/>
-    </linearGradient>
-    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FFE9A8"/>
-      <stop offset="1" stop-color="#FFB27A"/>
-    </linearGradient>
-    <clipPath id="r"><rect width="64" height="64" rx="15"/></clipPath>
-  </defs>
-  <g clip-path="url(#r)">
-    <rect width="64" height="64" fill="url(#bg)"/>
-    <g stroke="#F5A45B" stroke-width="3.2" stroke-linecap="round">
-      <path d="M32 9v6"/>
-      <path d="M15.5 16.5l4.2 4.2"/>
-      <path d="M48.5 16.5l-4.2 4.2"/>
-    </g>
-    <path d="M18 44a14 14 0 0 1 28 0z" fill="url(#sun)"/>
-    <path d="M9 44h46" stroke="#E8925A" stroke-width="3.2" stroke-linecap="round"/>
-    <g fill="#E8925A">
-      <rect x="20" y="50" width="6" height="6" rx="1.6"/>
-      <rect x="29" y="50" width="6" height="6" rx="1.6" fill="#F5A45B" opacity="0.55"/>
-      <rect x="38" y="50" width="6" height="6" rx="1.6"/>
-    </g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="BitOfDay">
+<defs><linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE9A8"/><stop offset="1" stop-color="#FF9A62"/></linearGradient></defs>
+<path d="M174 356a82 82 0 0 1 164 0z" fill="url(#sun)"/>
+<path d="M64 356H448" stroke="#F26A3D" stroke-width="28" stroke-linecap="round"/>
+<circle cx="133.7" cy="325.5" r="15" fill="none" stroke="#F26A3D" stroke-width="9"/>
+<circle cx="166.0" cy="267.8" r="15" fill="none" stroke="#F26A3D" stroke-width="9"/>
+<circle cx="223.0" cy="234.4" r="20" fill="#F26A3D"/>
+<circle cx="289.0" cy="234.4" r="15" fill="none" stroke="#F26A3D" stroke-width="9"/>
+<circle cx="346.0" cy="267.8" r="20" fill="#F26A3D"/>
+<circle cx="378.3" cy="325.5" r="15" fill="none" stroke="#F26A3D" stroke-width="9"/>
+<circle cx="87.2" cy="313.9" r="15" fill="none" stroke="#F26A3D" stroke-width="9"/>
+<circle cx="131.7" cy="234.3" r="15" fill="none" stroke="#F26A3D" stroke-width="9"/>
+<circle cx="210.4" cy="188.1" r="20" fill="#F26A3D"/>
+<circle cx="301.6" cy="188.1" r="20" fill="#F26A3D"/>
+<circle cx="380.3" cy="234.3" r="20" fill="#F26A3D"/>
+<circle cx="424.8" cy="313.9" r="20" fill="#F26A3D"/>
+<circle cx="40.6" cy="302.3" r="15" fill="none" stroke="#F26A3D" stroke-width="9"/>
+<circle cx="97.4" cy="200.7" r="20" fill="#F26A3D"/>
+<circle cx="197.8" cy="141.8" r="20" fill="#F26A3D"/>
+<circle cx="314.2" cy="141.8" r="15" fill="none" stroke="#F26A3D" stroke-width="9"/>
+<circle cx="414.6" cy="200.7" r="15" fill="none" stroke="#F26A3D" stroke-width="9"/>
+<circle cx="471.4" cy="302.3" r="20" fill="#F26A3D"/>
 </svg>
