@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+    DRAFT PENDING LEGAL REVIEW.
+    This page hosts the Stashfold Privacy Policy so the Chrome Web Store can link to a public URL.
+    It is not legal advice and counsel has not approved it. Do not treat it as a final policy.
+    Source: BitOfDay/stashfold PRIVACY.md on branch cursor/pro-upgrade-f9f2 (pull request 1), last updated December 13, 2026.
+    Visible draft banners from that markdown are omitted on purpose. They belong only in this comment.
+    Open point for counsel: confirm the synced-storage sentence against the current ExtensionPay library and the browser's sync terms before this policy is final.
+    The support address in the source draft ("the support address BitOfDay lists on the store page") is info@bitofday.com.
+  -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stashfold Privacy Policy | BitOfDay</title>
+  <meta name="description" content="Privacy policy for the Stashfold browser extension by BitOfDay. Stashes stay on your device. No ads, and browsing data is not sold." />
+  <link rel="canonical" href="https://bitofday.com/stashfold/privacy/" />
+  <meta name="theme-color" content="#F3F0E8" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="BitOfDay" />
+  <meta property="og:title" content="Stashfold Privacy Policy" />
+  <meta property="og:description" content="How the Stashfold extension handles information. Stashes stay on your device." />
+  <meta property="og:url" content="https://bitofday.com/stashfold/privacy/" />
+  <meta property="og:image" content="https://bitofday.com/assets/stashfold/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Stashfold Privacy Policy" />
+  <meta name="twitter:image" content="https://bitofday.com/assets/stashfold/og.png" />
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="sf-page">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="BitOfDay home">
+        <img src="/favicon.svg" alt="" width="38" height="38" />
+        <span>BitOfDay</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="/#about">About</a>
+        <a href="/closecall/">Close Call</a>
+        <a href="/stashfold/" aria-current="page">Stashfold</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="doc-hero doc-hero-sf">
+      <div class="wrap">
+        <div class="inner">
+          <p class="breadcrumb"><a href="/">BitOfDay</a> / <a href="/stashfold/">Stashfold</a> / Privacy Policy</p>
+          <span class="eyebrow">Stashfold</span>
+          <h1>Stashfold Privacy Policy</h1>
+          <p class="meta">BitOfDay · Last updated December 13, 2026</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap doc">
+      <article>
+        <p>BitOfDay makes Stashfold. This policy describes how the extension handles information. The short version: BitOfDay does not collect personal information. Stashes stay on the device. There are no ads, and browsing data is not sold or sent anywhere.</p>
+
+        <h2>Information BitOfDay collects</h2>
+        <p>BitOfDay does not collect personal information. The extension has no BitOfDay account, no analytics, no advertising, and no crash reporting. We do not receive, sell, share, or rent personal information.</p>
+
+        <h2>What stays on your device</h2>
+        <p>When you stash tabs, the extension stores, in the browser's local extension storage on that device:</p>
+        <ul>
+          <li>the stash name</li>
+          <li>the title and URL of each saved tab</li>
+          <li>whether the tab was pinned</li>
+          <li>earlier copies kept so a removal can be undone</li>
+          <li>settings you choose, such as theme, where a stash opens, and the time you agreed to the Terms of Use</li>
+          <li>while a stash is set to follow a window, a temporary note of that window, cleared when the browser closes</li>
+          <li>a yes/no cache of whether this install has paid for Pro, so Pro still opens if the payment check cannot reach the network</li>
+        </ul>
+        <p>That stash storage is <code>chrome.storage.local</code> on the device. The extension does not use host permissions. Its pages block their own network requests. It does not load remote fonts, images, scripts, or favicons. It does not read the contents of the pages you visit.</p>
+
+        <h2>Payments</h2>
+        <p>Pro is an optional one-time purchase. Payments are processed by ExtensionPay and Stripe, not by BitOfDay.</p>
+        <p>If you pay, or if you restore a purchase by logging in, the email you enter and your payment information go to ExtensionPay and Stripe. BitOfDay does not receive your card number. The extension does not send your stashes, page titles, URLs, or browsing history with that payment.</p>
+        <p>The extension contacts extensionpay.com only to ask whether this install is paid, and to open the payment or login page when you click the button. That check uses an install key ExtensionPay creates. The yes/no answer is cached on the device. If extensionpay.com cannot be reached, the free plan keeps working, and a paid install keeps the last cached answer. Nothing you already stashed is deleted.</p>
+        <p>ExtensionPay's library stores its install key and paid record in the browser's extension storage. It uses synced extension storage when the browser allows it, and local storage otherwise. If you are signed in to the browser's sync, the browser may copy that payment record, which can include the email you paid with, to your other signed-in browsers. Your stashes are stored separately, in local storage, and are not part of that payment record.</p>
+
+        <h2>No ads</h2>
+        <p>The extension does not show ads. It does not sell browsing data. It does not send browsing data to BitOfDay, to ExtensionPay, or to anyone else.</p>
+
+        <h2>Export and import</h2>
+        <p>If you export, the browser downloads a JSON file to a location you choose. Export stays available on the free plan. If you import, the extension reads a file you pick. We never receive either file.</p>
+
+        <h2>Permissions</h2>
+        <p>The extension asks only for:</p>
+        <ul>
+          <li><strong>Tabs</strong>, to read the title and URL of tabs you choose to save, and to open those URLs again</li>
+          <li><strong>Storage</strong>, to keep stashes, copies, settings, and the cached Pro answer on the device</li>
+        </ul>
+        <p>The manifest also lists a content script that runs only on extensionpay.com. It exists so a finished payment or login can unlock Pro. It does not run on other websites. The extension does not ask for host permissions, and it does not ask to read page contents.</p>
+
+        <h2>How long it stays</h2>
+        <p>Stashes remain until you remove a copy in the extension, replace them by importing a backup, or uninstall the extension. Uninstalling removes the extension's stored data, including the cached Pro answer. BitOfDay has no server copy of your stashes to delete, because we never received one. ExtensionPay and Stripe keep payment records under their own policies.</p>
+
+        <h2>Children</h2>
+        <p>The extension is a general productivity tool. BitOfDay does not knowingly collect personal information from children. A payment, if someone chooses to pay, is handled by ExtensionPay and Stripe under their rules.</p>
+
+        <h2>Contact</h2>
+        <div class="contact">
+          <p>Privacy questions can go to BitOfDay at <a href="mailto:info@bitofday.com">info@bitofday.com</a>.</p>
+          <p>How Stashfold handles information is also part of the <a href="/stashfold/terms/">Terms of Use</a>, which choose the laws of the State of New York.</p>
+        </div>
+      </article>
+      <p style="margin:1.5rem 0 0"><a href="/stashfold/">← Back to Stashfold</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span class="footer-brand"><img src="/favicon.svg" alt="" width="26" height="26" /> © 2026 BitOfDay</span>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="/">Home</a>
+        <a href="/stashfold/">Stashfold</a>
+        <a href="/stashfold/terms/">Terms of Use</a>
+        <a href="mailto:info@bitofday.com">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

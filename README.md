@@ -1,2 +1,30 @@
 # bitofday.github.io
-I am a Developer for everyday use.
+
+BitOfDay is an indie studio site for small, privacy-first everyday apps. No ads, and we don't sell data. The site is static HTML and CSS for GitHub Pages. Nunito is self-hosted from `assets/fonts` under the SIL Open Font License (`assets/fonts/OFL.txt`). There are no analytics or ad scripts.
+
+## Stashfold
+
+Stashfold is a Chromium extension that saves groups of tabs by project. A saved project is a stash. Pages:
+
+- [Stashfold](https://bitofday.com/stashfold/)
+- [Privacy Policy](https://bitofday.com/stashfold/privacy/) — public URL for the Chrome Web Store
+- [Terms of Use](https://bitofday.com/stashfold/terms/)
+- [Brand](https://bitofday.com/stashfold/brand/)
+
+The store button is a “Coming soon” state. To point it at a listing, search this repo for `CHROME WEB STORE CTA` and follow the comment in `stashfold/index.html`. Update both the hero and the install section.
+
+### Palette
+
+Taken from the extension UI, so the site and the popup match. Primary `#1F4F4A`, deep `#163B37`, accent mist `#9ED9D1`. Light paper `#FBF8F2` on canvas `#F3F0E8`, ink `#1C1915`, muted `#5C564C`. Dark canvas `#141311`, dark paper `#1E1C19`, dark ink `#F4F0E7`. In dark mode the mist carries buttons and links. Full swatches and contrast notes are on the brand page.
+
+### Logo
+
+The mark is one ribbon folded twice, with the middle run in mist. It is an original mark: not a browser tab, a document, or a stack of windows.
+
+- `assets/stashfold/logo-mark.svg` — mark
+- `assets/stashfold/logo-lockup.svg` — mark plus wordmark (Inter SemiBold; “fold” in primary)
+- `assets/stashfold/icon16.png`, `icon32.png`, `icon48.png`, `icon128.png` — store and extension sizes
+- `assets/stashfold/og.png` — 1200×630 share image
+- `assets/stashfold/tile-440x280.png` — Chrome Web Store promo tile
+
+Leave clear space of about one ribbon-stroke around the mark. Don't stretch it, recolor the mist bar outside this palette, or redraw it as a tab. On this site, headings stay in Nunito so Stashfold sits with the rest of BitOfDay. Use the SVG lockup when the logo is used on its own. The popup header still draws a small two-bar glyph in the same teal; this mark is the one for the site and the store.
