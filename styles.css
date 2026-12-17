@@ -313,7 +313,7 @@ a:hover { color: var(--accent); }
 .app-hero .sub { margin: 0.9rem 0 0; color: var(--muted); font-size: 1.1rem; max-width: 34rem; }
 .shots { display: flex; justify-content: center; align-items: flex-end; gap: 0; position: relative; padding: 1rem 0 0; }
 .shots .phone { width: 210px; margin: 0; }
-.shots .phone.side { width: 180px; display: none; opacity: 0.96; }
+.shots .phone.side { width: 180px; display: none; }
 .shots .phone.left { transform: rotate(-6deg) translateX(30px); }
 .shots .phone.right { transform: rotate(6deg) translateX(-30px); }
 .shots .phone.center { z-index: 2; }
@@ -965,7 +965,7 @@ section[id] { scroll-margin-top: 6rem; }
 #apps .wrap, #contact .wrap, #preview .wrap, #privacy .wrap, #install .wrap {
   perspective: 1400px;
 }
-.card, .app-card, .device, .contact-box, .sf-install, .shots, .sf-pair .sf-frame {
+.card, .app-card, .device, .contact-box, .sf-install, .sf-pair .sf-frame {
   transform: translateY(var(--lift, 0px)) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
   transform-style: preserve-3d;
   transition: transform 0.5s cubic-bezier(.16, 1, .3, 1), box-shadow 0.35s ease;
@@ -1052,29 +1052,42 @@ section[id] { scroll-margin-top: 6rem; }
   box-shadow: inset 0 2px 3px rgba(120, 80, 40, 0.14), 0 1px 0 var(--lip);
 }
 
-.shots { transform-style: preserve-3d; padding-bottom: 1.4rem; }
-.shots::before {
+/* The orb and contact shadow stay outside the phone fan's 3D context.
+   A translateZ disc inside preserve-3d is a flat plane, and the side
+   phones' rotateY swings their screens through that plane. */
+.shots-scene {
+  position: relative;
+  transform: translateY(var(--lift, 0px)) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transform-style: flat;
+  transition: transform 0.5s cubic-bezier(.16, 1, .3, 1);
+}
+.shots-scene::before {
   content: "";
   position: absolute;
   left: 50%; bottom: 8px;
   width: 72%; height: 34px;
-  transform: translateX(-50%) translateZ(-20px);
+  transform: translateX(-50%);
   background: radial-gradient(closest-side, rgba(120, 70, 30, 0.28), transparent 72%);
   pointer-events: none;
-  z-index: -1;
+  z-index: 0;
 }
-.shots::after {
-  content: "";
+.shots-orb {
   position: absolute;
   width: 210px; height: 210px;
   right: 6%; top: -6%;
   border-radius: 50%;
-  z-index: -1;
+  z-index: 0;
   pointer-events: none;
   background: radial-gradient(circle at 32% 30%, #FFF6D8, #FFE9A8 36%, #F0B45A 100%);
   box-shadow: inset -12px -14px 20px rgba(170, 90, 20, 0.22), inset 8px 8px 12px rgba(255, 255, 255, 0.65);
-  transform: translateZ(-48px);
 }
+.shots-stage {
+  position: relative;
+  z-index: 1;
+  perspective: 1400px;
+  perspective-origin: 50% 42%;
+}
+.shots { transform-style: preserve-3d; padding-bottom: 1.4rem; }
 .shots .phone { transform-style: preserve-3d; transform-origin: center bottom; }
 .shots .phone.center { transform: translateZ(28px) rotateX(6deg); }
 @media (min-width: 560px) {
@@ -1209,7 +1222,7 @@ section[id] { scroll-margin-top: 6rem; }
     max-width: 100%;
   }
   .stage-floor { bottom: 0; }
-  .shots::after { width: 140px; height: 140px; top: 0; }
+  .shots-orb { width: 140px; height: 140px; top: 0; }
   .sf-orb { width: 120px; height: 120px; right: 0; top: -12px; }
   .sf-stage { transform: rotateX(calc(3deg + var(--rx, 0deg))) rotateY(0deg); }
   .sf-pair .sf-frame,
