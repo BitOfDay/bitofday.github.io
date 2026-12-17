@@ -38,45 +38,107 @@
       <nav class="nav" aria-label="Main">
         <a href="#about">About</a>
         <a href="#apps">Apps</a>
-        <a href="/stashfold/">Stashfold</a>
+        <div class="nav-switch">
+          <a class="nav-tab nav-tab-sf" href="/stashfold/">Stashfold</a>
+          <a class="nav-tab nav-tab-cc" href="/closecall/">Close Call</a>
+        </div>
         <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="wrap hero-grid">
-        <div>
+    <section class="hero" id="stashfold">
+      <div class="wrap">
+        <nav class="product-tabs" aria-label="Products">
+          <a class="product-tab product-tab-sf" href="/stashfold/">
+            <img src="/assets/stashfold/logo-mark.svg" alt="" width="44" height="44" />
+            <span><strong>Stashfold</strong><small>Tab stashes for Chrome, Brave, Edge, and Opera</small></span>
+          </a>
+          <a class="product-tab product-tab-cc" href="/closecall/">
+            <span class="product-tab-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.9 2.1z"/></svg>
+            </span>
+            <span><strong>Close Call</strong><small>Personal safety for Android 16</small></span>
+          </a>
+        </nav>
+        <div class="hero-grid">
+        <div class="hero-copy">
           <span class="eyebrow"><span class="dot" aria-hidden="true"></span> Indie software studio</span>
-          <h1>Bit<span class="sun">Of</span>Day</h1>
-          <p class="tagline">A bit of sunshine in your day.</p>
+          <p class="studio-mark">Bit<span class="sun">Of</span>Day</p>
+          <p class="studio-line">A bit of sunshine in your day.</p>
+          <h1>Stashfold</h1>
+          <p class="tagline">Stash your tabs. Find anything.</p>
+        </div>
+        <div class="hero-art">
+          <div class="sf-stage flagship-stage" data-depth="hero">
+            <div class="sf-orb" aria-hidden="true"></div>
+            <figure class="sf-frame">
+              <img src="/assets/stashfold/popup-light.png" width="800" height="1184" alt="Stashfold popup in light mode. Two stashes are saved, Kitchen remodel and Spring trip. The free plan offers an upgrade to Pro for $7, once." />
+              <figcaption>Light theme</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="hero-more">
+          <p class="sub">Save the tabs in a window as a stash, open that stash again, and search titles and URLs as you type. A saved project is called a stash. It stays in the browser, on this device.</p>
           <p class="sub">Simple apps that turn a hard day into a better one, one bit at a time.</p>
+          <div class="meta-row">
+            <span class="store-cta store-cta-soon"><span class="dot" aria-hidden="true"></span> Coming soon to the Chrome Web Store</span>
+            <span class="badge badge-sf">Free · up to 5 stashes</span>
+            <span class="badge badge-sf">Pro $7 once</span>
+          </div>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#apps">See our apps <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn-sf" href="/stashfold/">Learn more about Stashfold <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn-soft" href="#apps">See our apps</a>
             <a class="btn btn-soft" href="#about">About BitOfDay</a>
           </div>
         </div>
+        </div>
+      </div>
+    </section>
 
-        <div class="hero-art" aria-hidden="true">
-          <div class="phone-stack">
+    <section class="section section-soft" id="apps">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Our apps</span>
+          <h2>Stashfold and Close Call</h2>
+          <p>A browser extension that keeps a window of tabs together, and a personal safety app for Android.</p>
+        </div>
+
+        <article class="app-card" id="closecall">
+          <div class="app-art">
             <div class="phone">
-              <img src="/assets/closecall-incoming-call.webp" alt="" width="540" height="918" />
-            </div>
-            <div class="float-chip chip-vol">
-              <span class="ico ico-gold">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6B4A05" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v10"/><path d="M7 9l5-5 5 5"/><rect x="4" y="17" width="16" height="3" rx="1.5"/></svg>
-              </span>
-              <span>Hold Volume Up<small>5 seconds for a call</small></span>
-            </div>
-            <div class="float-chip chip-send">
-              <span class="ico ico-sky">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E3A5F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4L3 21l1.1-8.9A8.4 8.4 0 1 1 21 11.5z"/></svg>
-              </span>
-              <span>You tap Send<small>No automatic texts</small></span>
+              <img src="/assets/closecall-schedule.webp" alt="Close Call screen for scheduling a realistic incoming call" width="540" height="918" loading="lazy" />
             </div>
           </div>
-        </div>
+          <div>
+            <div class="app-title-row">
+              <div class="app-icon" aria-hidden="true">
+                <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.9 2.1z"/></svg>
+              </div>
+              <div>
+                <h3><a href="/closecall/">Close Call</a></h3>
+                <p class="app-kicker">Personal safety for Android 16</p>
+              </div>
+            </div>
+            <p class="desc">A discreet way out. Hold Volume Up for a realistic incoming call, or schedule one ahead. Close Call prepares your location text; you tap Send.</p>
+            <div class="meta-row">
+              <!-- PLAY STORE CTA — swap at launch =====================================
+                   Now:    the "Coming soon to Google Play" pill below (no link yet).
+                   Launch: replace the <span class="store-cta store-cta-soon">…</span>
+                           with this link (delete the span):
+                   <a class="store-cta store-cta-live" href="https://play.google.com/store/apps/details?id=com.photonationx.closecall">Get it on Google Play</a>
+                   Future Google Play link: https://play.google.com/store/apps/details?id=com.photonationx.closecall
+                   ================================================================== -->
+              <span class="store-cta store-cta-soon"><span class="dot" aria-hidden="true"></span> Coming soon to Google Play</span>
+              <span class="badge badge-sky">Android 16</span>
+              <span class="badge badge-gold">$2.99 on Google Play</span>
+            </div>
+            <a class="btn btn-primary" href="/closecall/">Learn more about Close Call <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <p class="more-apps">More little apps are on the way. ☀️</p>
       </div>
     </section>
 
@@ -113,77 +175,6 @@
       </div>
     </section>
 
-    <section class="section section-soft" id="apps">
-      <div class="wrap">
-        <div class="section-head">
-          <span class="eyebrow">Our apps</span>
-          <h2>Close Call and Stashfold</h2>
-          <p>A personal safety app for Android, and a browser extension that keeps a window of tabs together.</p>
-        </div>
-
-        <article class="app-card">
-          <div class="app-art">
-            <div class="phone">
-              <img src="/assets/closecall-schedule.webp" alt="Close Call screen for scheduling a realistic incoming call" width="540" height="918" loading="lazy" />
-            </div>
-          </div>
-          <div>
-            <div class="app-title-row">
-              <div class="app-icon" aria-hidden="true">
-                <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.9 2.1z"/></svg>
-              </div>
-              <div>
-                <h3><a href="/closecall/">Close Call</a></h3>
-                <p class="app-kicker">Personal safety for Android 16</p>
-              </div>
-            </div>
-            <p class="desc">A discreet way out. Hold Volume Up for a realistic incoming call, or schedule one ahead. Close Call prepares your location text; you tap Send.</p>
-            <div class="meta-row">
-              <!-- PLAY STORE CTA — swap at launch =====================================
-                   Now:    the "Coming soon to Google Play" pill below (no link yet).
-                   Launch: replace the <span class="store-cta store-cta-soon">…</span>
-                           with this link (delete the span):
-                   <a class="store-cta store-cta-live" href="https://play.google.com/store/apps/details?id=com.photonationx.closecall">Get it on Google Play</a>
-                   Future Google Play link: https://play.google.com/store/apps/details?id=com.photonationx.closecall
-                   ================================================================== -->
-              <span class="store-cta store-cta-soon"><span class="dot" aria-hidden="true"></span> Coming soon to Google Play</span>
-              <span class="badge badge-sky">Android 16</span>
-              <span class="badge badge-gold">$2.99 on Google Play</span>
-            </div>
-            <a class="btn btn-primary" href="/closecall/">Learn more about Close Call <span class="arrow" aria-hidden="true">→</span></a>
-          </div>
-        </article>
-
-        <article class="app-card">
-          <div class="app-art app-art-sf">
-            <div class="ext-frame">
-              <img src="/assets/stashfold/popup-light.png" alt="Stashfold popup showing saved stashes and an upgrade to Pro" width="800" height="1184" loading="lazy" />
-            </div>
-          </div>
-          <div>
-            <div class="app-title-row">
-              <div class="app-icon app-icon-sf" aria-hidden="true">
-                <img src="/assets/stashfold/logo-mark.svg" alt="" width="38" height="38" />
-              </div>
-              <div>
-                <h3><a href="/stashfold/">Stashfold</a></h3>
-                <p class="app-kicker">Tab stashes for Chrome, Brave, Edge, and Opera</p>
-              </div>
-            </div>
-            <p class="desc">Stash your tabs. Find anything. Save a window as a stash, open it again, and search titles and URLs. Stashes stay on your device.</p>
-            <div class="meta-row">
-              <span class="store-cta store-cta-soon"><span class="dot" aria-hidden="true"></span> Coming soon to the Chrome Web Store</span>
-              <span class="badge badge-sf">Free · up to 5 stashes</span>
-              <span class="badge badge-sf">Pro $7 once</span>
-            </div>
-            <a class="btn btn-sf" href="/stashfold/">Learn more about Stashfold <span class="arrow" aria-hidden="true">→</span></a>
-          </div>
-        </article>
-
-        <p class="more-apps">More little apps are on the way. ☀️</p>
-      </div>
-    </section>
-
     <section class="section" id="contact">
       <div class="wrap">
         <div class="contact-box">
@@ -211,5 +202,6 @@
       </nav>
     </div>
   </footer>
+  <script src="/depth.js"></script>
 </body>
 </html>

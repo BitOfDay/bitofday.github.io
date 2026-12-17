@@ -37,8 +37,10 @@
       </a>
       <nav class="nav" aria-label="Main">
         <a href="/#about">About</a>
-        <a href="/closecall/">Close Call</a>
-        <a href="/stashfold/" aria-current="page">Stashfold</a>
+        <div class="nav-switch">
+          <a class="nav-tab nav-tab-sf" href="/stashfold/" aria-current="page">Stashfold</a>
+          <a class="nav-tab nav-tab-cc" href="/closecall/">Close Call</a>
+        </div>
         <a href="/#contact">Contact</a>
       </nav>
     </div>
@@ -46,7 +48,20 @@
 
   <main id="main">
     <section class="sf-hero">
-      <div class="wrap sf-hero-grid">
+      <div class="wrap">
+        <nav class="product-tabs" aria-label="Products">
+          <a class="product-tab product-tab-sf" href="/stashfold/" aria-current="page">
+            <img src="/assets/stashfold/logo-mark.svg" alt="" width="44" height="44" />
+            <span><strong>Stashfold</strong><small>Tab stashes for Chrome, Brave, Edge, and Opera</small></span>
+          </a>
+          <a class="product-tab product-tab-cc" href="/closecall/">
+            <span class="product-tab-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.9 2.1z"/></svg>
+            </span>
+            <span><strong>Close Call</strong><small>Personal safety for Android 16</small></span>
+          </a>
+        </nav>
+        <div class="sf-hero-grid">
         <div>
           <p class="breadcrumb"><a href="/">BitOfDay</a> / Stashfold</p>
           <div class="sf-kicker">
@@ -76,10 +91,14 @@
           </div>
         </div>
 
-        <figure class="sf-frame">
-          <img src="/assets/stashfold/popup-light.png" width="800" height="1184" alt="Stashfold popup in light mode. Two stashes are saved, Kitchen remodel and Spring trip. The free plan offers an upgrade to Pro for $7, once." />
-          <figcaption>Light theme</figcaption>
-        </figure>
+        <div class="sf-stage" data-depth="hero">
+          <div class="sf-orb" aria-hidden="true"></div>
+          <figure class="sf-frame">
+            <img src="/assets/stashfold/popup-light.png" width="800" height="1184" alt="Stashfold popup in light mode. Two stashes are saved, Kitchen remodel and Spring trip. The free plan offers an upgrade to Pro for $7, once." />
+            <figcaption>Light theme</figcaption>
+          </figure>
+        </div>
+        </div>
       </div>
     </section>
 
@@ -258,5 +277,6 @@
       </nav>
     </div>
   </footer>
+  <script src="/depth.js"></script>
 </body>
 </html>
