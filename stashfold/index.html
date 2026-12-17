@@ -4,14 +4,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Stashfold — Stash your tabs. Find anything. | BitOfDay</title>
-  <meta name="description" content="Stashfold is a Chromium extension from BitOfDay. Save a window of tabs as a stash, open it again, and search titles and URLs. Stashes stay on your device. Free for 5 stashes. Pro is $7, once." />
+  <meta name="description" content="Stashfold 2.0.2 from BitOfDay. Save tabs as a stash, keep the tab group's name and color in sync, and open a local folder as an HTML workspace in the browser. Free for 5 stashes and 1 read-only folder. Pro is $7, once." />
   <link rel="canonical" href="https://bitofday.com/stashfold/" />
   <meta name="theme-color" content="#F3F0E8" />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="BitOfDay" />
   <meta property="og:title" content="Stashfold — Stash your tabs. Find anything." />
-  <meta property="og:description" content="Save a window of tabs as a stash, open it again, and search titles and URLs. On your device. Free for 5 stashes. Pro is $7, once." />
+  <meta property="og:description" content="Stashfold 2.0.2. Tab-group name and color stay in sync, and a local folder opens as an HTML workspace in the browser. Free for 5 stashes. Pro is $7, once." />
   <meta property="og:url" content="https://bitofday.com/stashfold/" />
   <meta property="og:image" content="https://bitofday.com/assets/stashfold/og.png" />
   <meta property="og:image:width" content="1200" />
@@ -19,7 +19,7 @@
   <meta property="og:image:alt" content="Stashfold by BitOfDay. Stash your tabs. Find anything." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Stashfold — Stash your tabs. Find anything." />
-  <meta name="twitter:description" content="Save a window of tabs as a stash and find it again. On your device." />
+  <meta name="twitter:description" content="Stashfold 2.0.2. Sync a tab group's name and color, and open a local folder in the browser. On your device." />
   <meta name="twitter:image" content="https://bitofday.com/assets/stashfold/og.png" />
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -72,7 +72,7 @@
             </div>
           </div>
           <p class="lead">Stash your tabs. Find anything.</p>
-          <p class="sub">Save the tabs in a window as a stash, open that stash again, and search titles and URLs as you type. A saved project is called a stash. It stays in the browser, on this device.</p>
+          <p class="sub">Save the tabs in a window as a stash, open that stash again, and search titles and URLs as you type. Version 2.0.2 also keeps a tab group's name and color in step with that stash, and can open a folder on your PC or Mac as an HTML tab inside it. A stash stays in the browser, on this device.</p>
           <div class="meta-row">
             <!--
               CHROME WEB STORE CTA — swap at launch
@@ -80,15 +80,25 @@
               Launch: delete the span.store-cta-soon and put this in its place:
               <a class="store-cta store-cta-live" href="https://chromewebstore.google.com/detail/REPLACE_WITH_LISTING_ID">Add to Chrome</a>
               The same status is repeated in the Install section below. Update both.
+              The v2.0.2 zip link is separate. Leave it in place when the store button goes live.
             -->
             <span class="store-cta store-cta-soon"><span class="dot" aria-hidden="true"></span> Coming soon to the Chrome Web Store</span>
+            <span class="badge badge-sf">v2.0.2</span>
             <span class="badge badge-sf">Chrome, Brave, Edge, Opera</span>
             <span class="badge badge-sf">Free · Pro $7 once</span>
           </div>
           <div class="hero-actions">
-            <a class="btn btn-sf" href="#preview">See the popup <span class="arrow" aria-hidden="true">↓</span></a>
+            <a class="btn btn-sf" href="#workspace">See how folders work <span class="arrow" aria-hidden="true">↓</span></a>
             <a class="btn btn-soft" href="#plans">Free and Pro</a>
+            <a class="btn btn-soft" href="https://github.com/BitOfDay/stashfold/releases/tag/v2.0.2">Download v2.0.2</a>
           </div>
+          <nav class="sf-jumps" aria-label="On this page">
+            <a class="sf-jump" href="#features">Features</a>
+            <a class="sf-jump" href="#sync">Tab groups</a>
+            <a class="sf-jump" href="#workspace">Folder workspace</a>
+            <a class="sf-jump" href="#plans">Pricing</a>
+            <a class="sf-jump" href="#install">Download</a>
+          </nav>
         </div>
 
         <div class="sf-stage" data-depth="hero">
@@ -107,9 +117,23 @@
         <div class="section-head">
           <span class="eyebrow sf-eyebrow">What you can do</span>
           <h2>A window, put away, and easy to open again</h2>
-          <p>Open the extension, then stash or open. Both are two clicks. There is nothing to set up, and there are no spaces, tags, or accounts for your tabs.</p>
+          <p>Open the extension, then stash or open. Both are two clicks. A tab group's name and color stay tied to the stash. A folder on your computer can sit in that same group as an HTML tab. There is no account for your tabs, and cloud documents need no API setup.</p>
         </div>
         <div class="sf-features three">
+          <article class="card sf-feature">
+            <div class="icon-tile" style="background:#E5F0EE">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1F4F4A" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6"/><path d="M14 7h6"/><path d="M7 4v6"/><path d="M4 17h16"/><path d="M8 14l2 3 2-3"/></svg>
+            </div>
+            <h3>Name and color, both ways</h3>
+            <p>Rename or recolor the tab group at the top of Chrome, Brave, Edge, or Opera, and the linked stash updates. Rename the stash, or change its color, and the open tab group updates.</p>
+          </article>
+          <article class="card sf-feature">
+            <div class="icon-tile" style="background:#E5F0EE">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1F4F4A" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h6a2 2 0 0 1 2 2v12H6a2 2 0 0 1-2-2z"/><path d="M14 7h6v10a2 2 0 0 1-2 2h-4z"/><path d="M8 9h2M8 12h2"/></svg>
+            </div>
+            <h3>A folder in the tab</h3>
+            <p>Attach a folder with the browser's own folder prompt and open <code>workspace.html</code> inside that stash. Text files can be edited and saved back to the folder. No API key, and no separate app to install.</p>
+          </article>
           <article class="card sf-feature">
             <div class="icon-tile" style="background:#E5F0EE">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1F4F4A" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h10"/><path d="M14 12v5H4"/><path d="M4 17h16"/></svg>
@@ -156,16 +180,177 @@
       </div>
     </section>
 
+    <section class="section section-soft" id="sync">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Tab groups</span>
+          <h2>The name and the color travel both ways</h2>
+          <p>Opening a stash can put its tabs in a colored group at the top of the window. That group and the stash stay paired. You can edit the name in either place.</p>
+        </div>
+        <div class="sf-sync">
+          <article class="sf-sync-card">
+            <p class="sf-kicker-label">In the browser</p>
+            <div class="sf-group sf-group-lg" aria-hidden="true">
+              <span class="sf-group-label">Q4 Launch</span>
+              <span class="sf-tab">Launch site</span>
+              <span class="sf-tab is-active">Folder workspace</span>
+            </div>
+            <h3>Rename or recolor the group</h3>
+            <p>Change the group title, or its color, at the top of Chrome, Brave, Edge, or Opera. Stashfold writes that name and color onto the linked stash.</p>
+          </article>
+          <div class="sf-sync-mid">
+            <svg width="54" height="54" viewBox="0 0 54 54" aria-hidden="true">
+              <path d="M8 20h30l-7-7" fill="none" stroke="#1F4F4A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M46 34H16l7 7" fill="none" stroke="#1F4F4A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Both ways</span>
+          </div>
+          <article class="sf-sync-card">
+            <p class="sf-kicker-label">In Stashfold</p>
+            <div class="sf-stash-pill" aria-hidden="true">
+              <span class="sf-swatch-dot"></span>
+              <span><strong>Q4 Launch</strong><small>Same name, same color</small></span>
+            </div>
+            <h3>The stash follows, and leads</h3>
+            <p>The linked stash picks up the group's name and color. Rename the stash, or change its color in Stashfold, and the open tab group updates to match.</p>
+          </article>
+        </div>
+        <p class="sf-note">If every tab you stash already shares one named group, the new stash starts with that group's name and color.</p>
+      </div>
+    </section>
+
+    <section class="section" id="workspace">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">How it works</span>
+          <h2>A local folder, as an HTML tab</h2>
+          <p><code>workspace.html</code> opens inside the stash's tab group. It uses the browser's built-in folder prompt, the File System Access API in Chrome, Brave, Edge, and Opera. You do not create an API key, connect an OAuth app, or install a separate program.</p>
+        </div>
+
+        <article class="sf-example">
+          <h3>Example 1. A PC or Mac folder becomes a tab in the stash</h3>
+          <p>A normal web tab and a Folder Workspace tab can sit in the same colored group. The file tree is the real folder. The other pane is the file you have open.</p>
+          <figure class="sf-mock">
+            <div class="sf-browser">
+              <div class="sf-browser-bar">
+                <span class="sf-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <div class="sf-tabs">
+                  <div class="sf-group">
+                    <span class="sf-group-label">Q4 Launch</span>
+                    <span class="sf-tab">Launch site</span>
+                    <span class="sf-tab is-active">Folder workspace</span>
+                    <span class="sf-tab">Shared notes</span>
+                  </div>
+                </div>
+              </div>
+              <p class="sf-url"><span>workspace.html</span> Q4 Launch · folder on this computer</p>
+              <div class="sf-workspace">
+                <div class="sf-tree">
+                  <p class="sf-tree-title">Q4 Launch</p>
+                  <ul>
+                    <li class="is-current"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg> budget-notes.md</li>
+                    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M8 13h8M8 17h5"/></svg> q4-metrics.csv</li>
+                    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M8 13h8M8 17h8"/></svg> checklist.txt</li>
+                    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg> deck-outline.md</li>
+                    <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M8 15l2.5-3 2 2L16 10"/></svg> hero-banner.png</li>
+                    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M8 16h4"/></svg> proposal.pdf</li>
+                  </ul>
+                </div>
+                <div class="sf-editor">
+                  <div class="sf-editor-bar">
+                    <p class="sf-editor-name">budget-notes.md <span class="sf-kind">Markdown</span></p>
+                    <div class="sf-actions" aria-label="Read, edit, create, rename, and delete">
+                      <span class="sf-chip">Read</span>
+                      <span class="sf-chip is-primary">Edit</span>
+                      <span class="sf-chip">Create</span>
+                      <span class="sf-chip">Rename</span>
+                      <span class="sf-chip">Delete</span>
+                    </div>
+                  </div>
+                  <pre class="sf-doc"># Q4 launch notes
+
+Friday: send the deck.
+Keep the numbers in q4-metrics.csv.
+The hero image is hero-banner.png.</pre>
+                  <p class="sf-status">Saved budget-notes.md</p>
+                </div>
+              </div>
+            </div>
+            <figcaption>A colored Q4 Launch group. The Folder Workspace tab is the HTML page. The tree is the folder, and the notes are the open file.</figcaption>
+          </figure>
+          <p class="sf-callout"><strong>A save goes to the real folder.</strong> Press Save, or Ctrl+S (Command+S on a Mac), and Stashfold writes that file on your PC or Mac. There is no export step and no upload. The editor keeps an unsaved mark until you save, so you can see what will be written. The folder stays attached to this stash, and the workspace tab is there again the next time you open it.</p>
+          <p class="sf-callout sf-callout-soft"><strong>Read is free. Editing is Pro.</strong> Free can attach one folder and read it, including previews of images and PDFs. Pro ($7 once) unlocks read, edit, create, rename, and delete, on as many folders as you want. Text, Markdown, CSV, JSON, HTML, and code open in the editor. Images and PDFs preview in the tab. The buttons above are the workspace actions, not a separate installer.</p>
+        </article>
+
+        <article class="sf-example">
+          <h3>Example 2. Excel, PowerPoint, SharePoint, and Google Docs. No API setup.</h3>
+          <p>The question people ask first: do I need an API integration, an OAuth app, or an admin to approve access? You do not.</p>
+          <div class="sf-answer">
+            <p class="sf-answer-q">Do I need API integrations or admin permissions?</p>
+            <p class="sf-answer-a">No.</p>
+            <ul>
+              <li>No API integrations</li>
+              <li>No OAuth apps</li>
+              <li>No IT admin approval</li>
+              <li>No cloud uploads</li>
+            </ul>
+          </div>
+          <div class="sf-ways">
+            <article class="sf-way">
+              <h3>Cloud files stay browser tabs</h3>
+              <div class="sf-browser sf-browser-slim" aria-hidden="true">
+                <div class="sf-browser-bar">
+                  <span class="sf-dots"><i></i><i></i><i></i></span>
+                  <div class="sf-tabs">
+                    <div class="sf-group">
+                      <span class="sf-group-label">Q4 Launch</span>
+                      <span class="sf-tab">Excel Online</span>
+                      <span class="sf-tab">PowerPoint</span>
+                      <span class="sf-tab">Google Doc</span>
+                      <span class="sf-tab is-active">Folder</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p>SharePoint, Excel Online, PowerPoint Online, and Google Docs, Sheets, and Slides are ordinary pages. Open them, then stash those tabs. They stay in your normal browser session, right beside the local Folder Workspace tab. Stashfold does not sign in to those sites for you, and it does not copy the files to BitOfDay.</p>
+            </article>
+            <article class="sf-way">
+              <h3>A folder on your PC or Mac</h3>
+              <div class="sf-permit" aria-hidden="true">
+                <p class="sf-permit-kicker">Browser folder prompt</p>
+                <p class="sf-permit-title">Open this folder?</p>
+                <p class="sf-permit-path"><strong>Q4 Launch</strong><span>Documents / Q4 Launch</span></p>
+                <div class="sf-permit-actions">
+                  <span class="sf-chip">Cancel</span>
+                  <span class="sf-chip is-primary">Open</span>
+                </div>
+              </div>
+              <ul class="sf-file-list">
+                <li class="is-current"><span>checklist.txt</span><span class="sf-kind">Edit as text</span></li>
+                <li><span>q4-metrics.csv</span><span class="sf-kind">Edit as text</span></li>
+                <li><span>hero-banner.png</span><span class="sf-kind">Preview</span></li>
+                <li><span>proposal.pdf</span><span class="sf-kind">Preview</span></li>
+                <li><span>budget.xlsx</span><span class="sf-kind">In the folder</span></li>
+                <li><span>launch.pptx</span><span class="sf-kind">In the folder</span></li>
+              </ul>
+              <p>Pick any folder with one standard browser prompt. Stashfold then opens it in the HTML workspace tab. Text, Markdown, CSV, JSON, HTML, and code can be read and, on Pro, edited, created, renamed, and deleted there. Each save is written to that file on disk.</p>
+            </article>
+          </div>
+          <p class="sf-honest">Excel workbooks (<code>.xlsx</code>) and PowerPoint decks (<code>.pptx</code>) are not edited in the HTML text box. They stay in the same folder list, with the name, size, and date, so you can find them beside your notes. To change the workbook or the slides, open Excel Online, PowerPoint Online, Google Sheets, or the Office app you already use, and keep that tab in the same stash. Images and PDFs preview inside the workspace. If the folder is already synced by OneDrive or SharePoint on that PC or Mac, those apps sync the files you save, the same way they sync any other change in that folder. Stashfold does not upload the folder.</p>
+        </article>
+      </div>
+    </section>
+
     <section class="section section-soft" id="plans">
       <div class="wrap">
         <div class="section-head">
           <span class="eyebrow">Free and Pro</span>
-          <h2>Five stashes free. Unlimited for $7, once.</h2>
-          <p>Pro is a one-time purchase, not a subscription. You can use the free plan without paying. The price is shown again on the payment page before you pay.</p>
+          <h2>Five stashes free. One folder to try. Unlimited for $7, once.</h2>
+          <p>Pro is a one-time purchase through ExtensionPay, not a subscription. You can use the free plan without paying. The price is shown again on the payment page before you pay.</p>
         </div>
         <div class="sf-compare-wrap">
           <table class="sf-compare">
-            <caption>Stashes you already have stay in the list when there are more than 5. Stashfold will not delete them to enforce the free plan.</caption>
+            <caption>Stashes you already have stay in the list when there are more than 5. A folder you already attached stays too. Stashfold will not delete them to enforce the free plan.</caption>
             <thead>
               <tr>
                 <th scope="col">Feature</th>
@@ -178,6 +363,16 @@
                 <th scope="row">Stashes you can create</th>
                 <td>Up to 5</td>
                 <td>Unlimited</td>
+              </tr>
+              <tr>
+                <th scope="row">Local Folder HTML Workspace</th>
+                <td>1 folder, read and preview</td>
+                <td>Unlimited folders. Read, edit, create, rename, and delete, saved to that folder</td>
+              </tr>
+              <tr>
+                <th scope="row">Tab group name and color</th>
+                <td>Yes, both ways</td>
+                <td>Yes, both ways</td>
               </tr>
               <tr>
                 <th scope="row">Search, rename, remove, and undo</th>
@@ -239,7 +434,8 @@
           </div>
           <h2>It stays on your device</h2>
           <ul class="sf-promise">
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4F4A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Stash names, titles, and URLs stay in the browser's local extension storage. BitOfDay does not receive them.</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4F4A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Stash names, titles, URLs, and tab-group colors stay in the browser's local extension storage. BitOfDay does not receive them.</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4F4A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>A Local Folder HTML Workspace reads and saves files only in a folder you pick. Those files stay on your PC or Mac. They are not uploaded.</span></li>
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4F4A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>No ads. Browsing data is not sold, and it is not sent to BitOfDay or to ExtensionPay.</span></li>
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4F4A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Permissions are tabs and storage. The extension also reaches extensionpay.com, and only to check Pro or to open the payment or login page.</span></li>
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F4F4A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>No BitOfDay account for your stashes, no analytics, and no remote fonts or scripts in the popup.</span></li>
@@ -252,12 +448,13 @@
     <section class="section" id="install" style="padding-top:0">
       <div class="wrap">
         <div class="sf-install">
-          <span class="eyebrow" style="color:#9ED9D1">Install</span>
-          <h2>Coming soon to the Chrome Web Store</h2>
-          <p>Stashfold is not listed yet. When it is, this button becomes the store link. The same build also loads in Brave, Edge, and Opera.</p>
+          <span class="eyebrow" style="color:#9ED9D1">Download</span>
+          <h2>Stashfold 2.0.2</h2>
+          <p>The Chrome Web Store listing is still on the way. Until then, download the 2.0.2 zip, unzip <code>stashfold-extension-2.0.2.zip</code>, turn on developer mode, and choose Load unpacked. The same folder loads in Chrome, Brave, Edge, and Opera.</p>
           <div class="hero-actions">
-            <!-- CHROME WEB STORE CTA — swap at launch. See the matching comment in the hero. -->
+            <!-- CHROME WEB STORE CTA — swap at launch. See the matching comment in the hero. Leave the v2.0.2 release link in place. -->
             <span class="store-cta store-cta-soon"><span class="dot" aria-hidden="true"></span> Coming soon to the Chrome Web Store</span>
+            <a class="btn btn-soft" href="https://github.com/BitOfDay/stashfold/releases/tag/v2.0.2">Download v2.0.2</a>
             <a class="btn btn-soft" href="mailto:info@bitofday.com?subject=Stashfold">Ask about Stashfold</a>
           </div>
         </div>
