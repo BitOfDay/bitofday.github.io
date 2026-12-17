@@ -2,6 +2,10 @@
 
 BitOfDay is an indie studio site for small, privacy-first everyday apps. No ads, and we don't sell data. The site is static HTML and CSS for GitHub Pages. Nunito is self-hosted from `assets/fonts` under the SIL Open Font License (`assets/fonts/OFL.txt`). There are no analytics or ad scripts.
 
+The homepage, Close Call, and Stashfold use a CSS 3D material layer (raised surfaces, soft shadows, and pressable buttons). `depth.js` tilts those featured scenes toward a fine pointer. It makes no network requests, and it does nothing when the visitor prefers reduced motion or has no fine pointer. Privacy Policy, Terms, and the 404 page stay flat so they stay easy to read.
+
+Stashfold is the homepage flagship. Close Call is the next section. Both are tabs in the header, and each tab opens that product's full feature page.
+
 ## Stashfold
 
 Stashfold is a Chromium extension that saves groups of tabs by project. A saved project is a stash. Pages:

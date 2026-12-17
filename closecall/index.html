@@ -37,8 +37,10 @@
       </a>
       <nav class="nav" aria-label="Main">
         <a href="/#about">About</a>
-        <a href="/closecall/" aria-current="page">Close Call</a>
-        <a href="/stashfold/">Stashfold</a>
+        <div class="nav-switch">
+          <a class="nav-tab nav-tab-sf" href="/stashfold/">Stashfold</a>
+          <a class="nav-tab nav-tab-cc" href="/closecall/" aria-current="page">Close Call</a>
+        </div>
         <a href="/#contact">Contact</a>
       </nav>
     </div>
@@ -48,6 +50,18 @@
     <section class="page-hero app-hero">
       <div class="wrap">
         <p class="breadcrumb"><a href="/">BitOfDay</a> / <a href="/#apps">Apps</a> / Close Call</p>
+        <nav class="product-tabs" aria-label="Products">
+          <a class="product-tab product-tab-sf" href="/stashfold/">
+            <img src="/assets/stashfold/logo-mark.svg" alt="" width="44" height="44" />
+            <span><strong>Stashfold</strong><small>Tab stashes for Chrome, Brave, Edge, and Opera</small></span>
+          </a>
+          <a class="product-tab product-tab-cc" href="/closecall/" aria-current="page">
+            <span class="product-tab-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.9 2.1z"/></svg>
+            </span>
+            <span><strong>Close Call</strong><small>Personal safety for Android 16</small></span>
+          </a>
+        </nav>
         <div class="app-hero-grid">
           <div>
             <span class="eyebrow">Personal safety app</span>
@@ -72,7 +86,7 @@
             </div>
           </div>
 
-          <div class="shots">
+          <div class="shots" data-depth="hero">
             <div class="phone side left" aria-hidden="true">
               <img src="/assets/closecall-schedule.webp" alt="" width="540" height="918" />
             </div>
@@ -218,5 +232,6 @@
       </nav>
     </div>
   </footer>
+  <script src="/depth.js"></script>
 </body>
 </html>
