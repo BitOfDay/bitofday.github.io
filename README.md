@@ -8,7 +8,7 @@ Stashfold is the homepage flagship. Close Call is the next section. Both are tab
 
 ## Stashfold
 
-Stashfold is a Chromium extension that saves groups of tabs by project. A saved project is a stash. Pages:
+Stashfold is a Chromium extension that saves groups of tabs by project. A saved project is a stash. Version 2.0.2, linked from the site, keeps a browser tab group's name and color in step with the stash, and can open a PC or Mac folder as an HTML workspace tab using the browser's own folder prompt. Free is 5 stashes plus 1 read-only folder preview. Pro is $7 once, through ExtensionPay, for unlimited stashes and folder workspaces with read, edit, create, rename, and delete. The download points at the v2.0.2 release: [https://github.com/BitOfDay/stashfold/releases/tag/v2.0.2](https://github.com/BitOfDay/stashfold/releases/tag/v2.0.2). Pages:
 
 - [Stashfold](https://bitofday.com/stashfold/)
 - [Privacy Policy](https://bitofday.com/stashfold/privacy/) — public URL for the Chrome Web Store

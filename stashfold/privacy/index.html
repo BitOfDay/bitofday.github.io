@@ -6,6 +6,7 @@
     This page hosts the Stashfold Privacy Policy so the Chrome Web Store can link to a public URL.
     It is not legal advice and counsel has not approved it. Do not treat it as a final policy.
     Source: BitOfDay/stashfold PRIVACY.md on branch cursor/pro-upgrade-f9f2 (pull request 1), last updated December 13, 2026.
+    December 17, 2026: folder-workspace and tab-group sentences were added so this page matches Stashfold 2.0.2. Counsel has still not approved it.
     Visible draft banners from that markdown are omitted on purpose. They belong only in this comment.
     Open point for counsel: confirm the synced-storage sentence against the current ExtensionPay library and the browser's sync terms before this policy is final.
     The support address in the source draft ("the support address BitOfDay lists on the store page") is info@bitofday.com.
@@ -59,7 +60,7 @@
           <p class="breadcrumb"><a href="/">BitOfDay</a> / <a href="/stashfold/">Stashfold</a> / Privacy Policy</p>
           <span class="eyebrow">Stashfold</span>
           <h1>Stashfold Privacy Policy</h1>
-          <p class="meta">BitOfDay · Last updated December 13, 2026</p>
+          <p class="meta">BitOfDay · Last updated December 17, 2026</p>
         </div>
       </div>
     </section>
@@ -81,8 +82,11 @@
           <li>settings you choose, such as theme, where a stash opens, and the time you agreed to the Terms of Use</li>
           <li>while a stash is set to follow a window, a temporary note of that window, cleared when the browser closes</li>
           <li>a yes/no cache of whether this install has paid for Pro, so Pro still opens if the payment check cannot reach the network</li>
+          <li>a color for the stash, used to name and color the browser tab group, and kept in step when you rename or recolor either one</li>
+          <li>when you attach a folder in the browser: the folder's name and the browser's permission handle, kept on this device</li>
         </ul>
-        <p>That stash storage is <code>chrome.storage.local</code> on the device. The extension does not use host permissions. Its pages block their own network requests. It does not load remote fonts, images, scripts, or favicons. It does not read the contents of the pages you visit.</p>
+        <p>A Local Folder HTML Workspace is separate from the saved tab list. The free plan can read and preview files in one attached folder. Pro can also save edits, and create, rename, and delete files and folders you choose. Those reads and writes happen on this computer, in the folder you picked with the browser's own folder prompt. File contents are not uploaded to BitOfDay, and they are not sent with a Pro payment. A folder you already attached stays if you later use the free plan. The extension does not delete it to enforce the limit. Attaching that folder does not need an API key, an OAuth app, or a separate program.</p>
+        <p>That stash storage is <code>chrome.storage.local</code> on the device. The folder permission handle is stored on the device as well. The extension does not use host permissions. Its pages block their own network requests. It does not load remote fonts, images, scripts, or favicons. It does not read the contents of the websites you visit. It reads files only in a folder you pick.</p>
 
         <h2>Payments</h2>
         <p>Pro is an optional one-time purchase. Payments are processed by ExtensionPay and Stripe, not by BitOfDay.</p>
@@ -97,12 +101,16 @@
         <p>If you export, the browser downloads a JSON file to a location you choose. Export stays available on the free plan. If you import, the extension reads a file you pick. We never receive either file.</p>
 
         <h2>Permissions</h2>
-        <p>The extension asks only for:</p>
+        <p>The extension asks for:</p>
         <ul>
           <li><strong>Tabs</strong>, to read the title and URL of tabs you choose to save, and to open those URLs again</li>
-          <li><strong>Storage</strong>, to keep stashes, copies, settings, and the cached Pro answer on the device</li>
+          <li><strong>Storage</strong>, to keep stashes, copies, settings, colors, and the cached Pro answer on the device</li>
+          <li><strong>Tab groups</strong>, to name and color the group when a stash opens, and to keep that name and color in step with the stash</li>
+          <li><strong>Bookmarks</strong>, to create or update a bookmarks folder when you ask to bookmark a stash's websites. Files in a folder workspace are not bookmarked</li>
         </ul>
-        <p>The manifest also lists a content script that runs only on extensionpay.com. It exists so a finished payment or login can unlock Pro. It does not run on other websites. The extension does not ask for host permissions, and it does not ask to read page contents.</p>
+        <p>Attaching a Local Folder HTML Workspace uses the browser's own folder prompt (the File System Access API). That prompt is separate from the permissions above. It applies only to the folder you pick. The workspace does not need an API key or a separate program, and it does not upload the folder.</p>
+        <p>The manifest also includes native messaging and alarms. The Local Folder HTML Workspace does not use them. Attaching a folder uses the browser folder prompt described above.</p>
+        <p>The manifest also lists a content script that runs only on extensionpay.com. It exists so a finished payment or login can unlock Pro. It does not run on other websites. The extension does not ask for host permissions, and it does not ask to read the contents of the websites you visit.</p>
 
         <h2>How long it stays</h2>
         <p>Stashes remain until you remove a copy in the extension, replace them by importing a backup, or uninstall the extension. Uninstalling removes the extension's stored data, including the cached Pro answer. BitOfDay has no server copy of your stashes to delete, because we never received one. ExtensionPay and Stripe keep payment records under their own policies.</p>
